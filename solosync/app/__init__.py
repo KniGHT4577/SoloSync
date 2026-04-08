@@ -1,0 +1,2 @@
+"""SoloSync application package."""
+
